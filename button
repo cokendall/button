@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    .custom-button {
+      background-color: #07294b;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      font-size: 16px;
+      font-family: Century Gothic, sans-serif;
+      border-radius: 10px; /* semi-rounded corners */
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .custom-button:hover {
+      background-color: #0a3768; /* slightly lighter on hover */
+    }
+  </style>
+</head>
+<body>
+  <button class="custom-button">Click Me</button>
+</body>
+</html>
